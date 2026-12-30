@@ -49,7 +49,6 @@ p { margin: 0 0 1.1rem; }
 .pubs strong { font-weight: 600; }
 .after { margin-top: 1.4rem; }
 .yr { color: var(--muted); font-variant-numeric: tabular-nums; }
-.addr { display: block; }
 footer { border-top: 1px solid var(--line); padding: 1.5rem 0; color: var(--muted); font-size: .95rem; }
 
 @media (max-width: 46rem) {
