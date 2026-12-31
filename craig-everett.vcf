@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:Craig Everett
+N:Everett;Craig;;;
+item1.EMAIL;TYPE=INTERNET:ceverett@bankofsg.com
+item1.X-ABLabel:BOSG
+TEL;TYPE=CELL:703-505-2448
+item2.ADR:;;1 S Main St;St. George;UT;84770-3415;US;1 S Main St\nSt. George
+ \, UT 84770-3415\nUS
+item2.X-ABLabel:
+ORG:Bank of St. George
+TITLE:Board Member
+CATEGORIES:myContacts
+END:VCARD
